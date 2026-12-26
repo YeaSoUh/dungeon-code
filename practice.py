@@ -8,7 +8,6 @@ fire_sword = Weapon("Вогняний меч", 25)
 axe = Weapon("Крижана сокира", 40)
 potion2 = Potion("Зілля здоров'я", 50)
 
-
 inventory.add_item(sword)
 inventory.add_item(potion)
 inventory.add_item(fire_sword)
